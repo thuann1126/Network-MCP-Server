@@ -1,0 +1,48 @@
+# -----------------------------
+# Environment variables (IMPORTANT)
+# -----------------------------
+.env
+.env.*
+*.env
+
+# Hide config files with secrets
+config.json
+secrets.json
+claude_desktop_config.json
+
+# -----------------------------
+# Python virtual environments
+# -----------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -----------------------------
+# Python cache files
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -----------------------------
+# VS Code settings
+# -----------------------------
+.vscode/
+
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+
+# -----------------------------
+# Jupyter Notebook checkpoints
+# -----------------------------
+.ipynb_checkpoints/
