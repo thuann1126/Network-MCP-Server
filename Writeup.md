@@ -1,5 +1,5 @@
 # MCP Server with Claude Desktop
-1. Architecture Decisions
+## Architecture Decisions
 
 The system was designed using a client-server architecture, where the MCP (Model Context Protocol) server acts as a bridge between the user and the AI agent running in Claude Desktop.
 
@@ -45,7 +45,7 @@ Separates AI reasoning from execution logic
 Allows easy addition of new tools
 Enables local AI interaction without relying fully on external APIs
 Provides flexibility for future integration with other AI systems
-2. Challenges Faced
+## Challenges Faced
 a. Python Environment and Dependency Issues
 
 Several import errors occurred, such as:
@@ -94,7 +94,7 @@ Solution:
 Used logging and print statements in the server
 Tested functions independently before integrating
 Checked terminal output for runtime errors
-3. Security Considerations
+## Security Considerations
 a. Environment Variable Protection
 
 Sensitive data such as API keys and credentials are stored in a .env file instead of hardcoded in the source code.
